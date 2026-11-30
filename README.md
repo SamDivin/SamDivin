@@ -114,7 +114,7 @@ As COO of Qerious Labs I also run the delivery side of a studio: scoping work, p
 
 ## Selected work
 
-Seven products. Open any case study for the problem, my part and the engineering behind it.
+Six products. Open any case study for the problem, my part and the engineering behind it.
 
 <a href="https://integospaces.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-integospaces-dark.svg"><img src="assets/work-integospaces-light.svg" width="100%" alt="Integospaces. Digital infrastructure for modern cooperatives: members, savings, loans and governance in one place. Role: Lead Frontend and Mobile Engineer. Live at integospaces.com. Stack: Next.js, NestJS, PostgreSQL."></picture></a>
 
@@ -131,41 +131,6 @@ Seven products. Open any case study for the problem, my part and the engineering
 **Stack.** Next.js, NestJS, PostgreSQL.
 
 **Code.** Private company repository. Live at [integospaces.com](https://integospaces.com).
-
-</details>
-
-<br>
-
-<a href="https://ibimina.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-ibimina-dark.svg"><img src="assets/work-ibimina-light.svg" width="100%" alt="Ibimina. Shared, trustworthy records for Rwandan savings groups. One person writes, another confirms. Built: website, web app, API, mobile app. Live at ibimina.com. Stack: Next.js, NestJS, PostgreSQL, Expo."></picture></a>
-
-<details>
-<summary><b>Case study: Ibimina</b></summary>
-<br>
-
-**The problem.** A Rwandan savings group (an *ikimina*) keeps its money record in one notebook, held by one person. When a page goes missing or a number is disputed, the group's trust goes with it.
-
-**The product.** One record every member can read. Contributions, loans, payouts and meetings are written by one person and confirmed by another. Pending entries never count towards a balance, and confirmed history cannot be quietly changed. Loans follow rules the group publishes, with independent approvals. It works in English, Kinyarwanda and French.
-
-**What I built.**
-
-- The public website in three languages, with scroll-driven motion and display headings that resize themselves to fit a 360-pixel phone in every language
-- The web app for members and community officers, and a super-admin console for the platform
-- The API in NestJS: one authoritative server for the website and the mobile app
-- The PostgreSQL schema, where confirmed financial history is append-only and enforced by database triggers
-- The mobile app in Expo, on the same API, with session tokens in secure storage
-- Transactional emails, with a shared layout that holds up in dark mode and older mail clients
-
-**Engineering notes.**
-
-- Every financial write carries a unique request ID with a stored receipt, so a retried request never posts twice
-- Web pages never read the database; they ask the API as the signed-in member, so every client obeys the same rules
-- Rate limits, cross-site forgery checks and request-shape limits run before any endpoint does
-- A security test suite attacks the API the way a hostile client would, and runs in CI with the acceptance tests on every pull request
-- The threat model, API catalogue and architecture notes live in the repository
-
-**Stack.** Next.js, React, NestJS, PostgreSQL, Expo, GSAP, Zod.
-
-**Code.** Private repository. Public website at [ibimina.com](https://ibimina.com).
 
 </details>
 
@@ -336,7 +301,7 @@ The tools I reach for, by the job they do.
 | Role | Where | Focus |
 | --- | --- | --- |
 | **Lead Frontend & Mobile Engineer** | Integospaces | The web application and mobile app for cooperative management |
-| **Chief Operating Officer** | Qerious Labs LTD, Kigali | Delivery and operations for an AI-first product studio, and product engineering on studio products such as Ibimina |
+| **Chief Operating Officer** | Qerious Labs LTD, Kigali | Delivery and operations for an AI-first product studio, and product engineering on studio products |
 
 Building software since 2022.
 

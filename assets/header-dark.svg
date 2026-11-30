@@ -1,34 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
 <title id="title">Kwitonda Sam Divin</title>
 <desc id="desc">Senior full-stack and mobile engineer in Kigali, Rwanda. From the first screen to the database behind it. Lead Frontend and Mobile at Integospaces, COO at Qerious Labs LTD. Building since 2022. Open to work.</desc>
 <style>
-.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
-.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
-.kicker{font-size:16px;letter-spacing:2.6px;fill:#77776F}
-.name{font-size:138px;font-weight:800;letter-spacing:-6px;fill:#0E0E0D}
-.line{font-size:27px;font-weight:500;fill:#4E4E48}
-.lab{font-size:14px;letter-spacing:2.2px;fill:#77776F}
-.val{font-size:20px;font-weight:600;fill:#0E0E0D}
-.rise{animation:rise .95s cubic-bezier(.2,.7,.2,1) both}
-.d1{animation-delay:.1s}.d2{animation-delay:.24s}.d3{animation-delay:.42s}
-@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
-.rule{transform-origin:60px 0;animation:draw 1.2s .3s cubic-bezier(.2,.7,.2,1) both}
-@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.blink{animation:blink 1.8s steps(1,end) infinite}
-@keyframes blink{50%{opacity:.15}}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.12s}.d2{animation-delay:.26s}.d3{animation-delay:.42s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.draw{stroke-dasharray:1;animation:draw 1.6s .3s cubic-bezier(.6,.1,.2,1) both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.pop{animation:pop .5s .9s cubic-bezier(.3,1.6,.5,1) both;transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="1200" height="580" fill="#F2F2EC"/>
-<text class="mono kicker" x="60" y="76">SENIOR FULL-STACK &amp; MOBILE ENGINEER</text>
-<text class="mono kicker" x="1140" y="76" text-anchor="end">KIGALI, RWANDA · UTC+2</text>
-<text class="sans name rise" x="52" y="232">Kwitonda</text>
-<text class="sans name rise d1" x="248" y="368">Sam Divin</text>
-<text class="sans line rise d2" x="60" y="430">From the first screen to the database behind it.</text>
-<rect class="rule" x="60" y="468" width="1080" height="1.5" fill="#C9C9C1"/>
-<g class="rise d3">
-<text class="mono lab" x="60" y="506">NOW</text><text class="sans val" x="60" y="538">Lead Frontend &amp; Mobile, Integospaces</text><text class="mono lab" x="470" y="506">ALSO</text><text class="sans val" x="470" y="538">COO, Qerious Labs LTD</text><text class="mono lab" x="760" y="506">BUILDING SINCE</text><text class="sans val" x="760" y="538">2022</text>
-<text class="mono lab" x="960" y="506">STATUS</text>
-<rect class="blink" x="960" y="523" width="15" height="15" fill="#0E0E0D"/>
-<text class="sans val" x="986" y="538">Open to work</text>
-</g>
+<rect width="1200" height="600" fill="#121211"/>
+<path d="M110 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M210 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M310 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M410 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M510 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M610 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M710 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M810 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M910 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M1010 40V440" stroke="#5A5A54" stroke-width="1.5"/><path d="M110 40H1010" stroke="#5A5A54" stroke-width="1.5"/><path d="M110 140H1010" stroke="#5A5A54" stroke-width="1.5"/><path d="M110 240H1010" stroke="#5A5A54" stroke-width="1.5"/><path d="M110 340H1010" stroke="#5A5A54" stroke-width="1.5"/><path d="M110 440H1010" stroke="#5A5A54" stroke-width="1.5"/>
+<rect x="60" y="40" width="50" height="400" fill="#F4F4EF"/>
+<text transform="translate(93 416) rotate(-90)" font-family="'Arial Black','Archivo Black','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="900" letter-spacing="1.5" fill="#121211">FULL-STACK · MOBILE</text>
+<rect x="310.75" y="140.75" width="698.5" height="298.5" fill="#121211"/>
+<g transform="translate(126 162) scale(1.12)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 64C6 30 26 18 34 40S30 92 48 74S66 6 82 18S78 88 98 72S118 22 132 36S136 70 150 62" transform="translate(-5 7)" stroke="#F4F4EF" stroke-width="11.6"/><path class="draw" d="M0 64C6 30 26 18 34 40S30 92 48 74S66 6 82 18S78 88 98 72S118 22 132 36S136 70 150 62" stroke="#7D93FF" stroke-width="11.6" pathLength="1"/></g>
+<rect x="110.75" y="340.75" width="98.5" height="98.5" fill="#FCE24F"/>
+<g class="spin"><polygon points="200.0,390.0 184.5,393.5 198.4,401.3 182.6,400.3 193.7,411.6 178.7,406.2 186.2,420.2 173.4,410.9 176.6,426.4 167.0,413.8 165.7,429.6 160.0,414.8 154.3,429.6 153.0,413.8 143.4,426.4 146.6,410.9 133.8,420.2 141.3,406.2 126.3,411.6 137.4,400.3 121.6,401.3 135.5,393.5 120.0,390.0 135.5,386.5 121.6,378.7 137.4,379.7 126.3,368.4 141.3,373.8 133.8,359.8 146.6,369.1 143.4,353.6 153.0,366.2 154.3,350.4 160.0,365.2 165.7,350.4 167.0,366.2 176.6,353.6 173.4,369.1 186.2,359.8 178.7,373.8 193.7,368.4 182.6,379.7 198.4,378.7 184.5,386.5" fill="#121211"/></g>
+<rect x="251.0" y="381.0" width="18" height="18" fill="#7D93FF"/><path d="M231.2 390H288.8M260 361.2V418.8" stroke="#F4F4EF" stroke-width="2"/>
+<rect x="910.75" y="40.75" width="98.5" height="98.5" fill="#FCE24F"/>
+<g transform="translate(933.0 63.0) scale(2.2500)" fill="none" stroke="#2B47D9" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></g>
+<g class="rise"><rect x="330" y="82" width="373" height="42" fill="#F4F4EF"/><text x="348" y="110" font-family="'Arial Black','Archivo Black','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="900" letter-spacing="0.6" fill="#121211">SENIOR SOFTWARE ENGINEER</text></g>
+<text class="rise d1" x="330" y="246" font-family="'Arial Black','Archivo Black','Helvetica Neue',Arial,sans-serif" font-size="96" font-weight="900" letter-spacing="-1" fill="#F4F4EF">KWITONDA</text>
+<text class="rise d1" x="330" y="346" font-family="'Arial Black','Archivo Black','Helvetica Neue',Arial,sans-serif" font-size="96" font-weight="900" letter-spacing="-1" fill="#F4F4EF">SAM DIVIN</text>
+<g class="pop" transform="translate(730 334) rotate(-5)"><rect x="0" y="0" width="219" height="42" fill="#FCE24F" stroke="#F4F4EF" stroke-width="2"/><text x="110" y="29" text-anchor="middle" font-family="'Arial Black','Archivo Black','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="900" letter-spacing="0.5" fill="#0E0E0D">OPEN TO WORK</text></g>
+<text class="rise d2" x="334" y="428" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#7D93FF">From the first screen to the database behind it.</text>
+<rect x="1040" y="226" width="106" height="106" fill="#E7B5DA"/>
+<circle cx="1101.76" cy="217.28" r="52" fill="#F4F4EF"/><circle cx="1111.12" cy="212.08" r="52" fill="#FCE24F"/><circle cx="1108" cy="210" r="52" fill="none" stroke="#7D93FF" stroke-width="3.1"/>
+<path d="M1050 60C1120 60 1150 90 1150 150" fill="none" stroke="#F4F4EF" stroke-width="2"/>
+<rect x="1043" y="53" width="14" height="14" fill="#F4F4EF"/><rect x="1143" y="143" width="14" height="14" fill="#F4F4EF"/>
+<path d="M1150 60V143" stroke="#F4F4EF" stroke-width="1.5"/><circle cx="1150" cy="60" r="5" fill="#F4F4EF"/>
+<path d="M1059.0 389.0L1081.0 411.0M1081.0 389.0L1059.0 411.0" stroke="#F4F4EF" stroke-width="4.4"/><path d="M1113.0 389.0L1135.0 411.0M1135.0 389.0L1113.0 411.0" stroke="#F4F4EF" stroke-width="4.4"/>
+<path d="M60 482H1140" stroke="#F4F4EF" stroke-width="2"/>
+<g class="rise d3"><text x="60" y="520" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="2.2" fill="#8E8E86">NOW</text><text x="60" y="552" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#F4F4EF">Lead Frontend &amp; Mobile, Integospaces</text><text x="470" y="520" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="2.2" fill="#8E8E86">ALSO</text><text x="470" y="552" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#F4F4EF">COO, Qerious Labs LTD</text><text x="760" y="520" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="2.2" fill="#8E8E86">SINCE</text><text x="760" y="552" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#F4F4EF">2022</text><text x="920" y="520" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="2.2" fill="#8E8E86">BASED IN</text><text x="920" y="552" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#F4F4EF">Kigali, Rwanda</text></g>
 </svg>
