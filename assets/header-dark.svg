@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-labelledby="title desc">
+<title id="title">Kwitonda Sam Divin</title>
+<desc id="desc">Senior full-stack and mobile engineer in Kigali, Rwanda. From the first screen to the database behind it. Lead Frontend and Mobile at Integospaces, COO at Qerious Labs LTD. Building since 2022. Open to work.</desc>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.kicker{font-size:16px;letter-spacing:2.6px;fill:#77776F}
+.name{font-size:138px;font-weight:800;letter-spacing:-6px;fill:#0E0E0D}
+.line{font-size:27px;font-weight:500;fill:#4E4E48}
+.lab{font-size:14px;letter-spacing:2.2px;fill:#77776F}
+.val{font-size:20px;font-weight:600;fill:#0E0E0D}
+.rise{animation:rise .95s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.24s}.d3{animation-delay:.42s}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.rule{transform-origin:60px 0;animation:draw 1.2s .3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.blink{animation:blink 1.8s steps(1,end) infinite}
+@keyframes blink{50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="580" fill="#F2F2EC"/>
+<text class="mono kicker" x="60" y="76">SENIOR FULL-STACK &amp; MOBILE ENGINEER</text>
+<text class="mono kicker" x="1140" y="76" text-anchor="end">KIGALI, RWANDA · UTC+2</text>
+<text class="sans name rise" x="52" y="232">Kwitonda</text>
+<text class="sans name rise d1" x="248" y="368">Sam Divin</text>
+<text class="sans line rise d2" x="60" y="430">From the first screen to the database behind it.</text>
+<rect class="rule" x="60" y="468" width="1080" height="1.5" fill="#C9C9C1"/>
+<g class="rise d3">
+<text class="mono lab" x="60" y="506">NOW</text><text class="sans val" x="60" y="538">Lead Frontend &amp; Mobile, Integospaces</text><text class="mono lab" x="470" y="506">ALSO</text><text class="sans val" x="470" y="538">COO, Qerious Labs LTD</text><text class="mono lab" x="760" y="506">BUILDING SINCE</text><text class="sans val" x="760" y="538">2022</text>
+<text class="mono lab" x="960" y="506">STATUS</text>
+<rect class="blink" x="960" y="523" width="15" height="15" fill="#0E0E0D"/>
+<text class="sans val" x="986" y="538">Open to work</text>
+</g>
+</svg>
