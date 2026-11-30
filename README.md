@@ -345,22 +345,6 @@ Building software since 2022.
 ## Questions people ask
 
 <details>
-<summary><b>Can I see your code?</b></summary>
-<br>
-
-Most of what I build belongs to companies and clients, so the repositories are private. [CareBraids/Braids](https://github.com/CareBraids/Braids) is public, and in an interview I'm happy to walk through the architecture and code of the private work, screen by screen and file by file.
-
-</details>
-
-<details>
-<summary><b>Why does this GitHub account look new?</b></summary>
-<br>
-
-The account dates from 2025; my work dates from 2022. Nearly all of it lives in private company repositories, which a public profile cannot show.
-
-</details>
-
-<details>
 <summary><b>What roles are you open to?</b></summary>
 <br>
 
@@ -416,4 +400,3 @@ The fastest way to reach me is LinkedIn. For contract work, Upwork.
 <br>
 
 <p align="center"><sub>Kigali, Rwanda · UTC+2 · Building since 2022 · Open to work</sub></p>
-<p align="center"><sub>Brand icons from Simple Icons. Every logo belongs to its owner.</sub></p>
